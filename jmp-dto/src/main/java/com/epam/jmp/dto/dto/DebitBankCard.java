@@ -1,4 +1,4 @@
-package com.epam.jmp.dto;
+package com.epam.jmp.dto.dto;
 
 import java.util.Objects;
 
